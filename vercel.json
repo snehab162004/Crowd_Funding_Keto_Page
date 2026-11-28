@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/How%20to%20contribute%20on%20Ketto.html"
+    }
+  ]
+}
